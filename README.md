@@ -9,6 +9,8 @@ dotfiles for important stuff and/or instructions on how to configure them.
 [ ] Bash
   * .bashrc
   * readme.md
+  * installation script
+  * config script/s
 
 [ ] Vscode
 
@@ -16,5 +18,5 @@ dotfiles for important stuff and/or instructions on how to configure them.
 
 
 ### Resources
-[Vimrc config guide](https://www.freecodecamp.org/news/vimrc-configuration-guide-customize-your-vim-editor/)
-
+[Vimrc config guide](https://www.freecodecamp.org/news/vimrc-configuration-guide-customize-your-vim-editor/)     
+[Vim CheatSheet](https://vim.rtorr.com/)
